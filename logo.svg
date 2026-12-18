@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FF8A00"/><stop offset=".55" stop-color="#FF2E63"/><stop offset="1" stop-color="#7B2FF7"/>
+    </linearGradient>
+    <linearGradient id="dome" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFFFF"/><stop offset="1" stop-color="#FFE7C2"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="116" fill="url(#bg)"/>
+  <circle cx="400" cy="112" r="34" fill="#FFD23F" opacity=".95"/>
+  <!-- pin -->
+  <path d="M256 70c-86 0-150 64-150 146 0 104 150 226 150 226s150-122 150-226c0-82-64-146-150-146z" fill="#0E0B2B" opacity=".22"/>
+  <path d="M256 60c-86 0-150 64-150 146 0 104 150 226 150 226s150-122 150-226C406 124 342 60 256 60z" fill="#0E0B2B"/>
+  <!-- dome house -->
+  <path d="M166 268v-30c0-50 40-90 90-90s90 40 90 90v30z" fill="url(#dome)"/>
+  <rect x="160" y="262" width="192" height="58" rx="8" fill="url(#dome)"/>
+  <path d="M256 132v-18" stroke="#FFD23F" stroke-width="10" stroke-linecap="round"/>
+  <circle cx="256" cy="108" r="9" fill="#FFD23F"/>
+  <path d="M232 320v-42a24 24 0 0 1 48 0v42z" fill="#FF2E63"/>
+  <circle cx="200" cy="286" r="10" fill="#7B2FF7"/>
+  <circle cx="312" cy="286" r="10" fill="#7B2FF7"/>
+  <!-- palm frond -->
+  <path d="M352 236c18-40 54-54 84-46-26 4-46 18-58 40" fill="#00D68F"/>
+  <path d="M352 236c-4-34 14-62 40-74-14 20-20 44-18 70" fill="#00B37E"/>
+  <path d="M352 236l4 84" stroke="#00B37E" stroke-width="9" stroke-linecap="round"/>
+</svg>
